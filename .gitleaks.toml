@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "query-api-key"
+description = "Hardcoded API key in a URL"
+regex = '''(?i)[?&]api[_-]?key=([a-z0-9_-]{12,})'''
+secretGroup = 1
